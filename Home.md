@@ -1,24 +1,4 @@
 Welcome to the SimpleFluid wiki!
 
-Current Stories for Development:
- - Documentation
-  *  Create code docs for basic project (3 pts)
-  *  Create docs for user subroutine section (3 pts)
-
- - Expression Manager
-  *  Create user subroutine expression manager (7 pts)
-
- - Linear solver
-  *  Fix upwind/downwind shift issue in linear wave equation solver (1 pts)
-  *  Extend linear wave equation to 2D case (2 pts)
-  
- - Boundary Condition
-  *  Create 2D boundary condition base class (2 pts)
-  *  Create 1D/2D boundary condition from file (3 pts)
-
- - Initial Condition
-  *  Create 2D init condition base class (2 pts)
-  *  Create 1D/2D boundary condition from file (3 pts)
-
 Wiki To-Do Page:
   *  Link in docs to the page
