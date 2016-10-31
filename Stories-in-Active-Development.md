@@ -17,3 +17,7 @@ Current Stories for Development:
  - Initial Condition
   *  Create 2D init condition base class (2 pts)
   *  Create 1D/2D boundary condition from file (3 pts)
+
+- Bugs/Fixes
+  *  Discovered bug in every solver - using previous step at time (n+1) rather than n
+    -> Could lead to numerical instability, need to either fix or do analysis
