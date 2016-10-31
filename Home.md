@@ -1,4 +1,3 @@
 Welcome to the SimpleFluid wiki!
 
-Wiki To-Do Page:
-  *  Link in docs to the page
+Please refer to the pages to the right for details on the project!
