@@ -1,5 +1,9 @@
 Proposed Stories for Development, with point estimates:  
 
+ - Unit testing capabilities
+  *  Add in google unit test instructions
+  *  Add in regression test capabilities
+
  - Solver expression manager
   *  Divorce solution procedure type from inputs (8 pts)
   *  Implement generalized solver expression manager (21 pts)
