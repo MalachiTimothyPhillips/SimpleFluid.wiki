@@ -20,4 +20,4 @@ Current Stories for Development:
 
 - Bugs/Fixes
   *  Discovered bug in every solver - using previous step at time (n+1) rather than n
-    # Could lead to numerical instability, need to either fix or do analysis
+    - Could lead to numerical instability, need to either fix or do analysis
