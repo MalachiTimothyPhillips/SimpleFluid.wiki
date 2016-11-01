@@ -1,4 +1,9 @@
 Current Stories for Development:
+
+ - Explore higher order accurate solutions
+  *  Crank Nicholson
+  *  MacCormack Method
+
  - Documentation
   *  Create code docs for basic project (3 pts)
   *  Create docs for user subroutine section (3 pts)
@@ -18,6 +23,7 @@ Current Stories for Development:
   *  Create 1D/2D boundary condition from file (3 pts)
 
 - Bugs/Fixes
+  * Artificial viscosity term in linear wave solver (3 pts)
 
 
 Recently fixed:
