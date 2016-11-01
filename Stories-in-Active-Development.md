@@ -8,7 +8,7 @@ Current Stories for Development:
   *  MacCormack Method
 
  - Maintainability
-  *  Generalize 1D case to 2D, 3D, having no issue with swapping.
+  *  Generalize 1D case to 2D, 3D, having no issue with swapping (8pts)
     * This is simple for 2D case, where 1D is just (x,0) of 2D case (like looking at traces)
     * Not very efficient, but more plastic. Need to consider this
 
