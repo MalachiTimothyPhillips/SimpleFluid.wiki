@@ -7,7 +7,6 @@ Current Stories for Development:
   *  Create user subroutine expression manager (7 pts)
 
  - Linear solver
-  ***  Fix upwind/downwind shift issue in linear wave equation solver (1 pts)
   *  Extend linear wave equation to 2D case (2 pts)
   
  - Boundary Condition
@@ -25,3 +24,4 @@ Recently fixed:
   *  Discovered bug in every solver - using previous step at time (n+1) rather than n (2 pts)
     - Could lead to numerical instability, need to either fix or do analysis
 
+   *  Fix upwind/downwind shift issue in linear wave equation solver (1 pts)
