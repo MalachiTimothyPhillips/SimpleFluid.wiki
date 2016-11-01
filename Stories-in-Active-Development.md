@@ -28,6 +28,4 @@ Current Stories for Development:
 
 Recently fixed:
   *  Discovered bug in every solver - using previous step at time (n+1) rather than n (2 pts)
-    - Could lead to numerical instability, need to either fix or do analysis
-
-   *  Fix upwind/downwind shift issue in linear wave equation solver (1 pts)
+  *  Fix upwind/downwind shift issue in linear wave equation solver (1 pts)
