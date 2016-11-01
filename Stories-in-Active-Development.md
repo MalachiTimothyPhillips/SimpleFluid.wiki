@@ -19,5 +19,9 @@ Current Stories for Development:
   *  Create 1D/2D boundary condition from file (3 pts)
 
 - Bugs/Fixes
+
+
+Recently fixed:
   *  Discovered bug in every solver - using previous step at time (n+1) rather than n (2 pts)
     - Could lead to numerical instability, need to either fix or do analysis
+
