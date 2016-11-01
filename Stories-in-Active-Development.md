@@ -1,5 +1,8 @@
 Current Stories for Development:
 
+ - Programming/Speedup:
+  * Replace std::vector<std::vector<double>> with a type that isn't stupid (8 pts)
+
  - Explore higher order accurate solutions
   *  Crank Nicholson
   *  MacCormack Method
@@ -9,7 +12,7 @@ Current Stories for Development:
   *  Create docs for user subroutine section (3 pts)
 
  - Expression Manager
-  *  Create user subroutine expression manager (7 pts)
+  *  Create user subroutine expression manager (8 pts)
 
  - Linear solver
   *  Extend linear wave equation to 2D case (2 pts)
