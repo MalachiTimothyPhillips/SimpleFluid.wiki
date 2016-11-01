@@ -7,6 +7,11 @@ Current Stories for Development:
   *  Crank Nicholson
   *  MacCormack Method
 
+ - Maintainability
+  *  Generalize 1D case to 2D, 3D, having no issue with swapping.
+    * This is simple for 2D case, where 1D is just (x,0) of 2D case (like looking at traces)
+    * Not very efficient, but more plastic. Need to consider this
+
  - Documentation
   *  Create code docs for basic project (3 pts)
   *  Create docs for user subroutine section (3 pts)
