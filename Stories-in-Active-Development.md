@@ -2,6 +2,8 @@ Current Stories for Development:
 
  - Programming/Speedup:
   * Replace std::vector<std::vector<double>> with a type that isn't stupid (8 pts)
+    *boost::multi_array should work nicely
+  * Implement boost libraries in code
 
  - Explore higher order accurate solutions
   *  Crank Nicholson
