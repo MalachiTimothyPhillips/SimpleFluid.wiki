@@ -7,6 +7,7 @@ Current Stories for Development:
   * Replace std::vector<std::vector<double>> with a type that isn't stupid (8 pts)
     * boost::multi_array should work nicely
   * Implement boost libraries in code
+  * Refactor solution procedure to only differ in the step(), write_to_file(), and constructor (8 pts)
 
  - Explore higher order accurate solutions
   *  Crank Nicholson
