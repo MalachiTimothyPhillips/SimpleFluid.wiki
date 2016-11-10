@@ -1,3 +1,9 @@
+Parser Refactor:
+  * Enforce one universal parsing system
+    - Hide parser parameters away in the Equation
+
+***
+
 Boundary Condition Refactor:
   * Pass in the initial conditions
   * Use said initial conditions to find values on the boundary
