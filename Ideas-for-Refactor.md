@@ -1,0 +1,12 @@
+Much of the code in the solution procedure is similar to others.
+Instead of solution procedure for each method, only need 1-2 solution procedures.
+Children class would need their own apply_step(), write_to_file(), constructor (to dim 1D or 2D size)
+
+***
+
+Could divide as:
+  * Solution Procedure iterative in time
+
+  * Solution procedure for steady-state problems, such as solution of Laplace equation
+
+Alternatively, could have a separate routine to solve steady-state problems
