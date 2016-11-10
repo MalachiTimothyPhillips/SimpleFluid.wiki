@@ -16,3 +16,7 @@ Could divide as:
   * Solution procedure for steady-state problems, such as solution of Laplace equation
 
 Alternatively, could have a separate routine to solve steady-state problems
+
+***
+
+Make only one solution procedure, but handle all the other data in an equation that holds the details
